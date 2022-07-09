@@ -20,8 +20,12 @@ std::vector<std::string> stringSplit(const std::string& text, char delimiter) {
 int main() {
 
 	std::string strText;
+	char delim;
+	std::cout << "Enter text:\n";
 	std::getline(std::cin, strText);
-	auto v1 = stringSplit(strText, ',');
+	std::cout << "Enter delimiter:\n";
+	std::cin.get(delim);
+	auto v1 = stringSplit(strText, delim);
 	for (auto& s : v1) {
 		std::cout << s.length() << ':' << s << std::endl;
 	}
