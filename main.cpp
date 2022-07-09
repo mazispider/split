@@ -5,7 +5,7 @@
 #include <vector>
 
 #include <sstream>
-
+//I cannot return variable by reference because sv is temporary variale and strings will get destroyed at the end of the function
 std::vector<std::string> stringSplit(const std::string& text, char delimiter) {
 	std::vector<std::string> sv;
 	std::string token;
